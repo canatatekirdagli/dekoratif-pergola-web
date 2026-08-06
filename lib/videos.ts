@@ -1,0 +1,58 @@
+export const PROJECT_VIDEOS = [
+  {
+    id: "DbgQ39NKtCQ",
+    src: "/assets/videos/web/DbgQ39NKtCQ.mp4",
+    poster: "/assets/videos/posters/DbgQ39NKtCQ.jpg",
+    title: "Pergole proje videosu",
+    instagram: "https://www.instagram.com/p/DbgQ39NKtCQ/",
+  },
+  {
+    id: "Dba9ivWKmUm",
+    src: "/assets/videos/web/Dba9ivWKmUm.mp4",
+    poster: "/assets/videos/posters/Dba9ivWKmUm.jpg",
+    title: "Pergole uygulama videosu",
+    instagram: "https://www.instagram.com/p/Dba9ivWKmUm/",
+  },
+  {
+    id: "DbNa-sJKu7s",
+    src: "/assets/videos/web/DbNa-sJKu7s.mp4",
+    poster: "/assets/videos/posters/DbNa-sJKu7s.jpg",
+    title: "Dış mekan pergole videosu",
+    instagram: "https://www.instagram.com/p/DbNa-sJKu7s/",
+  },
+  {
+    id: "Daiduvwq8Xo",
+    src: "/assets/videos/web/Daiduvwq8Xo.mp4",
+    poster: "/assets/videos/posters/Daiduvwq8Xo.jpg",
+    title: "Motorlu pergole videosu",
+    instagram: "https://www.instagram.com/p/Daiduvwq8Xo/",
+  },
+  {
+    id: "DZj4VoTKvrR",
+    src: "/assets/videos/web/DZj4VoTKvrR.mp4",
+    poster: "/assets/videos/posters/DZj4VoTKvrR.jpg",
+    title: "Bioklimatik pergole videosu",
+    instagram: "https://www.instagram.com/p/DZj4VoTKvrR/",
+  },
+  {
+    id: "DXxBW8SItZ-",
+    src: "/assets/videos/web/DXxBW8SItZ-.mp4",
+    poster: "/assets/videos/posters/DXxBW8SItZ-.jpg",
+    title: "Pergole montaj videosu",
+    instagram: "https://www.instagram.com/p/DXxBW8SItZ-/",
+  },
+  {
+    id: "DSr420uiO8E",
+    src: "/assets/videos/web/DSr420uiO8E.mp4",
+    poster: "/assets/videos/posters/DSr420uiO8E.jpg",
+    title: "Cam balkon ve pergole videosu",
+    instagram: "https://www.instagram.com/p/DSr420uiO8E/",
+  },
+  {
+    id: "DQUnlVKCFqz",
+    src: "/assets/videos/web/DQUnlVKCFqz.mp4",
+    poster: "/assets/videos/posters/DQUnlVKCFqz.jpg",
+    title: "Pergole proje tanıtım videosu",
+    instagram: "https://www.instagram.com/p/DQUnlVKCFqz/",
+  },
+] as const;
