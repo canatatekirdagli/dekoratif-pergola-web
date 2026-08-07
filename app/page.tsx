@@ -105,7 +105,7 @@ const schema = {
     ...PROJECT_VIDEOS.slice(0, 4).map((video) => ({
       "@type": "VideoObject",
       name: video.title,
-      description: `${video.title} — Dekoratif Pergola uygulama örneği`,
+      description: `${video.title} - Dekoratif Pergola uygulama örneği`,
       thumbnailUrl: `${SITE_URL}${video.poster}`,
       contentUrl: `${SITE_URL}${video.src}`,
       publisher: { "@id": `${SITE_URL}/#organization` },

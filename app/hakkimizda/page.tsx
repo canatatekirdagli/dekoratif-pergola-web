@@ -66,7 +66,7 @@ export default function AboutPage() {
       <main className="container section">
         <div className="card about-text">
           <div className="eyebrow">Kurumsal</div>
-          <h1>Hakkımızda — Pergole İmalatı ve Montaj</h1>
+          <h1>Hakkımızda - Pergole İmalatı ve Montaj</h1>
           <p>
             Dekoratif Pergola olarak İstanbul başta olmak üzere Türkiye&apos;nin her yerine{" "}
             <strong>pergole sistemleri</strong>, motorlu pergole, bioklimatik pergole, cam balkon
