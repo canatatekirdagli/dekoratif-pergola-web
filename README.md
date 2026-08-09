@@ -23,6 +23,6 @@ npm start
 1. Projeyi GitHub'a push et
 2. [vercel.com](https://vercel.com) → Import Project
 3. Framework: Next.js (otomatik)
-4. Domain bağla: `decoratifpergola.com`
+4. Domain bağla: `www.dekoratifpergola.com`
 
 Eski `.html` URL'leri otomatik olarak yeni route'lara 301 yönlendirilir.

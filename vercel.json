@@ -1,0 +1,22 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "dekoratifpergola.com" }],
+      "destination": "https://www.dekoratifpergola.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.decoratifpergola.com" }],
+      "destination": "https://www.dekoratifpergola.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "decoratifpergola.com" }],
+      "destination": "https://www.dekoratifpergola.com/:path*",
+      "permanent": true
+    }
+  ]
+}

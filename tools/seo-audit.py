@@ -1,4 +1,4 @@
-# SEO Audit for Next.js (decoratifpergola.com)
+# SEO Audit for Next.js (www.dekoratifpergola.com)
 # Usage:
 #   py tools/seo-audit.py
 #   py tools/seo-audit.py http://localhost:3000
@@ -58,7 +58,7 @@ def audit_html(path: str, status: int, html: str) -> dict:
     for attrs in extract(r"<img\b([^>]*)>", html):
         if not re.search(r"\balt\s*=", attrs, re.I):
             missing_alt += 1
-    internal_links = extract(r'href=["\'](/[^"\']*|https://decoratifpergola\.com[^"\']*)["\']', html)
+    internal_links = extract(r'href=["\'](/[^"\']*|https://www\.dekoratifpergola\.com[^"\']*)["\']', html)
 
     title = re.sub(r"\s+", " ", titles[0]).strip() if titles else ""
     desc = descriptions[0] if descriptions else ""

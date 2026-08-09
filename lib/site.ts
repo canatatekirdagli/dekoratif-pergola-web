@@ -1,4 +1,4 @@
-export const SITE_URL = "https://decoratifpergola.com";
+export const SITE_URL = "https://www.dekoratifpergola.com";
 export const SITE_NAME = "Dekoratif Pergola";
 
 export const PHONE_PRIMARY_DISPLAY = "+90 542 621 06 25";
