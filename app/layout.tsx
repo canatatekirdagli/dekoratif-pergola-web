@@ -30,6 +30,11 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  verification: {
+    // Google Search Console HTML tag doğrulama kodu (content değeri)
+    // Vercel/hosting env: NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION=xxxxxxxxxxxx
+    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION,
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
