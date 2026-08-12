@@ -17,8 +17,7 @@ export const PHONE_DISPLAY = PHONE_PRIMARY_DISPLAY;
 /** @deprecated Use PHONE_PRIMARY_* */
 export const PHONE_E164 = PHONE_PRIMARY_E164;
 
-export const WHATSAPP_URL =
-  "https://wa.me/905426210625?text=Merhaba%20Dekoratif%20Pergola,%20bilgi%20almak%20istiyorum.";
+export const WHATSAPP_URL = `https://wa.me/${PHONE_SECONDARY_E164.replace("+", "")}?text=Merhaba%20Dekoratif%20Pergola,%20bilgi%20almak%20istiyorum.`;
 
 export const INSTAGRAM_URL = "https://www.instagram.com/dekoratifcampergole";
 
