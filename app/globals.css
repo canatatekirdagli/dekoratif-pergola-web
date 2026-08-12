@@ -25,6 +25,10 @@ body {
   color: var(--text);
 }
 
+body {
+  padding-bottom: 88px;
+}
+
 a {
   color: inherit;
   text-decoration: none;
@@ -849,6 +853,49 @@ p {
   height: 18px;
 }
 
+.floating-social {
+  position: fixed;
+  left: 14px;
+  right: 14px;
+  bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+  z-index: 20;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  pointer-events: none;
+}
+
+.floating-social-btn {
+  pointer-events: auto;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.2);
+  transition: transform 0.2s ease;
+}
+
+.floating-social-btn:hover {
+  transform: translateY(-2px);
+}
+
+.floating-social-btn .icon-instagram,
+.floating-social-btn .icon-whatsapp {
+  width: 22px;
+  height: 22px;
+}
+
+.floating-social-btn-instagram {
+  background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+}
+
+.floating-social-btn-whatsapp {
+  background: linear-gradient(135deg, #25d366, #1da851);
+}
+
 .contact-btn.instagram-btn {
   background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
   color: #ffffff;
@@ -1250,5 +1297,20 @@ p {
 
   .faq-whatsapp {
     flex-direction: column;
+  }
+
+  body {
+    padding-bottom: 82px;
+  }
+
+  .floating-social {
+    left: 12px;
+    right: 12px;
+    bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .floating-social-btn {
+    width: 50px;
+    height: 50px;
   }
 }

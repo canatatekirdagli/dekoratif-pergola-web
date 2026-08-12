@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
+import { FloatingSocialButtons } from "@/components/FloatingSocialButtons";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { GOOGLE_ADS_ID, SITE_NAME, SITE_URL } from "@/lib/site";
@@ -56,6 +57,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </Script>
         <SiteHeader />
         {children}
+        <FloatingSocialButtons />
         <SiteFooter />
       </body>
     </html>
