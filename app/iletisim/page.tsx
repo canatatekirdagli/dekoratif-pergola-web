@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Script from "next/script";
 import { InstagramIcon } from "@/components/InstagramIcon";
 import { JsonLd } from "@/components/JsonLd";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { buildPageMetadata } from "@/lib/seo";
 import {
+  GOOGLE_ADS_CONTACT_CONVERSION,
   INSTAGRAM_URL,
   PHONE_PRIMARY_DISPLAY,
   PHONE_PRIMARY_E164,
@@ -67,6 +69,11 @@ export default function ContactPage() {
   return (
     <>
       <JsonLd data={schema} />
+      <Script id="google-ads-contact-conversion" strategy="afterInteractive">
+        {`
+          gtag('event', 'conversion', {'send_to': '${GOOGLE_ADS_CONTACT_CONVERSION}'});
+        `}
+      </Script>
       <main className="container section">
         <div className="contact-grid">
           <section className="card">

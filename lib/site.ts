@@ -4,6 +4,9 @@ export const SITE_NAME = "Dekoratif Pergola";
 /** Google Ads / gtag.js izleme kimliği */
 export const GOOGLE_ADS_ID = "AW-18381134729";
 
+/** İletişim sayfası dönüşüm etiketi (sayfa yükleme) */
+export const GOOGLE_ADS_CONTACT_CONVERSION = `${GOOGLE_ADS_ID}/uBk3CJvMnd8cEIm357xE`;
+
 export const PHONE_PRIMARY_DISPLAY = "+90 542 621 06 25";
 export const PHONE_PRIMARY_E164 = "+905426210625";
 export const PHONE_SECONDARY_DISPLAY = "+90 543 908 80 38";
