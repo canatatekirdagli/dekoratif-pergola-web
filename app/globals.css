@@ -752,6 +752,8 @@ p {
   display: grid;
   gap: 10px;
   margin-top: 16px;
+  position: relative;
+  z-index: 2;
 }
 
 .contact-btn {
@@ -785,6 +787,15 @@ p {
   background: var(--surface-2);
   color: var(--text);
   border: 1px solid var(--border);
+  cursor: pointer;
+  position: relative;
+  z-index: 1;
+}
+
+.contact-btn.phone-btn:hover,
+.contact-btn.phone-btn:focus-visible {
+  color: var(--text);
+  text-decoration: none;
 }
 
 .contact-btn .icon-whatsapp,
@@ -806,6 +817,17 @@ p {
   border-radius: 10px;
   padding: 10px 12px;
   background: var(--surface-2);
+}
+
+.contact-phone-link,
+a[href^="tel:"] {
+  cursor: pointer;
+}
+
+.contact-phone-link {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 .site-footer {
@@ -855,19 +877,10 @@ p {
   height: 18px;
 }
 
-.floating-social {
+.floating-social-btn {
   position: fixed;
-  left: 14px;
-  right: 14px;
   bottom: calc(14px + env(safe-area-inset-bottom, 0px));
   z-index: 20;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  pointer-events: none;
-}
-
-.floating-social-btn {
   pointer-events: auto;
   width: 54px;
   height: 54px;
@@ -891,10 +904,12 @@ p {
 }
 
 .floating-social-btn-instagram {
+  left: 14px;
   background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
 }
 
 .floating-social-btn-whatsapp {
+  right: 14px;
   background: linear-gradient(135deg, #25d366, #1da851);
 }
 
@@ -1306,14 +1321,17 @@ p {
     padding-bottom: 82px;
   }
 
-  .floating-social {
-    left: 12px;
-    right: 12px;
-    bottom: calc(10px + env(safe-area-inset-bottom, 0px));
-  }
-
   .floating-social-btn {
     width: 50px;
     height: 50px;
+    bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .floating-social-btn-instagram {
+    left: 12px;
+  }
+
+  .floating-social-btn-whatsapp {
+    right: 12px;
   }
 }

@@ -6,6 +6,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { buildPageMetadata } from "@/lib/seo";
 import {
+  buildTelHref,
   GOOGLE_ADS_CONTACT_CONVERSION,
   INSTAGRAM_URL,
   PHONE_PRIMARY_DISPLAY,
@@ -90,9 +91,13 @@ export default function ContactPage() {
               </div>
               <div>
                 <strong>Telefon:</strong>{" "}
-                <a href={`tel:${PHONE_PRIMARY_E164}`}>{PHONE_PRIMARY_DISPLAY}</a>
+                <a className="contact-phone-link" href={buildTelHref(PHONE_PRIMARY_E164)}>
+                  {PHONE_PRIMARY_DISPLAY}
+                </a>
                 {" - "}
-                <a href={`tel:${PHONE_SECONDARY_E164}`}>{PHONE_SECONDARY_DISPLAY}</a>
+                <a className="contact-phone-link" href={buildTelHref(PHONE_SECONDARY_E164)}>
+                  {PHONE_SECONDARY_DISPLAY}
+                </a>
               </div>
               <div>
                 <strong>Instagram:</strong>{" "}
@@ -133,7 +138,11 @@ export default function ContactPage() {
                   <WhatsAppIcon />
                   WhatsApp ile Yaz
                 </a>
-                <a className="contact-btn phone-btn" href={`tel:${PHONE_PRIMARY_E164}`}>
+                <a
+                  className="contact-btn phone-btn"
+                  href={buildTelHref(PHONE_PRIMARY_E164)}
+                  aria-label={`${PHONE_PRIMARY_DISPLAY} numarasini ara`}
+                >
                   <svg
                     viewBox="0 0 24 24"
                     fill="none"
@@ -145,7 +154,11 @@ export default function ContactPage() {
                   </svg>
                   {PHONE_PRIMARY_DISPLAY}
                 </a>
-                <a className="contact-btn phone-btn" href={`tel:${PHONE_SECONDARY_E164}`}>
+                <a
+                  className="contact-btn phone-btn"
+                  href={buildTelHref(PHONE_SECONDARY_E164)}
+                  aria-label={`${PHONE_SECONDARY_DISPLAY} numarasini ara`}
+                >
                   <svg
                     viewBox="0 0 24 24"
                     fill="none"

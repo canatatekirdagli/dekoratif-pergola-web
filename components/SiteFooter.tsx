@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { InstagramIcon } from "@/components/InstagramIcon";
 import {
+  buildTelHref,
   INSTAGRAM_URL,
   PHONE_PRIMARY_DISPLAY,
   PHONE_PRIMARY_E164,
@@ -29,9 +30,9 @@ export function SiteFooter() {
         <p>© 2026 Dekoratif Pergola. Tüm hakları saklıdır.</p>
         <p className="footer-contact">
           Tel:{" "}
-          <a href={`tel:${PHONE_PRIMARY_E164}`}>{PHONE_PRIMARY_DISPLAY}</a>
+          <a href={buildTelHref(PHONE_PRIMARY_E164)}>{PHONE_PRIMARY_DISPLAY}</a>
           {" - "}
-          <a href={`tel:${PHONE_SECONDARY_E164}`}>{PHONE_SECONDARY_DISPLAY}</a>
+          <a href={buildTelHref(PHONE_SECONDARY_E164)}>{PHONE_SECONDARY_DISPLAY}</a>
         </p>
       </div>
     </footer>

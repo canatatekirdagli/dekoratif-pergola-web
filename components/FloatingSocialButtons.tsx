@@ -4,7 +4,7 @@ import { INSTAGRAM_URL, WHATSAPP_URL } from "@/lib/site";
 
 export function FloatingSocialButtons() {
   return (
-    <div className="floating-social" aria-label="Hizli sosyal baglantilar">
+    <>
       <a
         href={INSTAGRAM_URL}
         target="_blank"
@@ -23,6 +23,6 @@ export function FloatingSocialButtons() {
       >
         <WhatsAppIcon />
       </a>
-    </div>
+    </>
   );
 }

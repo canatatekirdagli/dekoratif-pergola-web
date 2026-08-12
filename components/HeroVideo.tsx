@@ -1,6 +1,6 @@
 "use client";
 
-import { PHONE_PRIMARY_E164 } from "@/lib/site";
+import { buildTelHref, PHONE_PRIMARY_E164 } from "@/lib/site";
 import { PROJECT_VIDEOS } from "@/lib/videos";
 
 type HeroVideoProps = {
@@ -31,7 +31,7 @@ export function HeroVideo({ brand, title, description }: HeroVideoProps) {
         <h1>{title}</h1>
         <p>{description}</p>
         <div className="home-hero-actions">
-          <a className="btn btn-hero" href={`tel:${PHONE_PRIMARY_E164}`}>
+          <a className="btn btn-hero" href={buildTelHref(PHONE_PRIMARY_E164)}>
             Hemen Ara
           </a>
           <a className="btn btn-hero-outline" href="#videolar">

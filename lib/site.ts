@@ -12,6 +12,10 @@ export const PHONE_PRIMARY_E164 = "+905426210625";
 export const PHONE_SECONDARY_DISPLAY = "+90 543 908 80 38";
 export const PHONE_SECONDARY_E164 = "+905439088038";
 
+export function buildTelHref(e164: string): string {
+  return `tel:${e164.replace(/\s/g, "")}`;
+}
+
 /** @deprecated Use PHONE_PRIMARY_* */
 export const PHONE_DISPLAY = PHONE_PRIMARY_DISPLAY;
 /** @deprecated Use PHONE_PRIMARY_* */
