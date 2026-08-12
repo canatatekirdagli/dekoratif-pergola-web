@@ -762,6 +762,7 @@ p {
   padding: 12px 16px;
   border-radius: 12px;
   font-weight: 600;
+  text-decoration: none;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
@@ -777,6 +778,7 @@ p {
 
 .contact-btn.whatsapp-btn:hover {
   background: var(--whatsapp-dark);
+  color: #ffffff;
 }
 
 .contact-btn.phone-btn {
@@ -904,6 +906,7 @@ p {
 
 .contact-btn.instagram-btn:hover {
   filter: brightness(1.05);
+  color: #ffffff;
 }
 
 .contact-btn .icon-instagram {
@@ -1179,7 +1182,7 @@ p {
   height: 18px;
 }
 
-.section a:not(.btn),
+.section a:not(.btn):not(.contact-btn):not(.nav-whatsapp):not(.nav-instagram),
 .card a:not(.btn):not(.contact-btn):not(.nav-whatsapp),
 .home-split-content a:not(.btn),
 .about-text a,
