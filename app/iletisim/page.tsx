@@ -71,6 +71,8 @@ export default function ContactPage() {
       <JsonLd data={schema} />
       <Script id="google-ads-contact-conversion" strategy="afterInteractive">
         {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
           gtag('event', 'conversion', {'send_to': '${GOOGLE_ADS_CONTACT_CONVERSION}'});
         `}
       </Script>
