@@ -31,7 +31,7 @@ export const PROJECT_VIDEOS = [
     id: "DZj4VoTKvrR",
     src: "/assets/videos/web/DZj4VoTKvrR.mp4",
     poster: "/assets/videos/posters/DZj4VoTKvrR.jpg",
-    title: "Bioklimatik pergole videosu",
+    title: "Pergole videosu",
     instagram: "https://www.instagram.com/p/DZj4VoTKvrR/",
   },
   {
@@ -52,7 +52,7 @@ export const PROJECT_VIDEOS = [
     id: "DQUnlVKCFqz",
     src: "/assets/videos/web/DQUnlVKCFqz.mp4",
     poster: "/assets/videos/posters/DQUnlVKCFqz.jpg",
-    title: "Pergole proje tanıtım videosu",
+    title: "Giyotin videosu",
     instagram: "https://www.instagram.com/p/DQUnlVKCFqz/",
   },
 ] as const;
